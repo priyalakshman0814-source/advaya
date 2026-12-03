@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Program Portfolio at Advaya Humanistic Systems." name="description"/>
+  <title>Program Portfolio — ADVAYA Humanistic Systems</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  
+  <link href="assets/site.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header id="top">
+   <div class="nav">
+    <a aria-label="Advaya Humanistic Systems home" class="brand" href="advaya_title_case_selected.html#home">
+     <img alt="Advaya emblem" src="assets/01_advaya_emblem.png"/>
+     <span>
+      <strong> 
+       advaya
+      </strong>
+      <small>
+       Humanistic Systems
+      </small>
+     </span>
+    </a>
+    <button aria-label="Open navigation" class="menu" onclick="document.querySelector('.links').classList.toggle('open')">
+     ☰
+    </button>
+    <nav class="links">
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#approach">Our Approach</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#dimensions">Dimensions of Change</a>
+       <a href="advaya_title_case_selected.html#enable-change">How We Enable Change</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#practice">What We Do</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#program-portfolio">Program Portfolio</a>
+       <a href="advaya_title_case_selected.html#orsc">ORSC</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#stories">Client Stories</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#events">Events &amp; Experiences</a>
+       <a href="advaya_title_case_selected.html#transformation-in-practice">Transformation in Practice</a>
+       <a href="advaya_title_case_selected.html#industry-experience">Industry Experience</a>
+       <a href="advaya_title_case_selected.html#partners">Organizations we Partnered</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#about">About Us</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#about">Advaya Story</a>
+       <a href="advaya_title_case_selected.html#people">People</a>
+       <a href="advaya_title_case_selected.html#purpose">Our Purpose &amp; Principles</a>
+       <a href="advaya_title_case_selected.html#values">Our Guiding Values</a>
+      </div>
+     </div>
+      <a class="cta" href="advaya_title_case_selected.html#conversation">
+       Let&rsquo;s Talk
+       <i>
+       </i>
+      </a>
+     </nav>
+   </div>
+  </header>
+  <main>
+   <section class="subpage">
+    <div class="wrap">
+     <a class="back-link" href="advaya_title_case_selected.html#program-portfolio">&larr; Back to What We Do</a>
+     <h1>Program Portfolio</h1>
+     <div class="page-content">
+
+<style>
+/* ==========================================
+   ADVAYA – PROGRAM PORTFOLIO
+   Uniform, elegant, compact card design
+   ========================================== */
+
+.program-portfolio {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+/* All cards share the same appearance */
+.program-card {
+    background: #fdfdfb;
+    border: 1px solid rgba(47, 75, 60, 0.14);
+    border-radius: 16px;
+    padding: 30px 32px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    min-height: auto;
+    overflow: hidden;
+}
+
+.program-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(47, 75, 60, 0.06);
+}
+
+/* Program number */
+.program-number {
+    font-size: 12px;
+    letter-spacing: 1.8px;
+    font-weight: 500;
+    color: #8a998e;
+    margin-bottom: 18px;
+}
+
+/* Program name */
+.program-name {
+    font-size: 30px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: #2f4b3c;
+    margin: 0 0 12px;
+}
+
+/* Program title */
+.program-title {
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #46594d;
+    margin: 0 0 16px;
+}
+
+/* Small decorative divider */
+.program-divider {
+    width: 40px;
+    height: 1px;
+    background: #9aaa9e;
+    margin: 18px 0;
+}
+
+/* Program tagline */
+.program-description {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #68766d;
+    margin: 0;
+}
+
+/* Future content area */
+.program-content-placeholder {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(47, 75, 60, 0.12);
+    font-size: 13px;
+    color: #929c95;
+    line-height: 1.6;
+}
+
+/* Remove any special featured-card styling */
+.program-card.featured {
+    background: #fdfdfb;
+    color: inherit;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .program-portfolio {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .program-card {
+        padding: 24px;
+    }
+
+    .program-name {
+        font-size: 26px;
+    }
+
+    .program-title {
+        font-size: 16px;
+    }
+}
+</style>
+
+
+<div class="program-portfolio">
+
+    <!-- PROGRAM 01 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 01</div>
+
+        <h2 class="program-name">LEAD</h2>
+
+        <div class="program-title">
+            Leadership Development
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Developing Conscious, Effective Leaders
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 02 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 02</div>
+
+        <h2 class="program-name">CONNECT</h2>
+
+        <div class="program-title">
+            Organisation &amp; Relationship Systems Coaching (ORSC)
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Building Effective Leadership Relationships
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 03 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 03</div>
+
+        <h2 class="program-name">EXPERIENCE</h2>
+
+        <div class="program-title">
+            Human Process Labs
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Learning Through Experience &amp; Reflection
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 04 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 04</div>
+
+        <h2 class="program-name">FTM</h2>
+
+        <div class="program-title">
+            First Time Managers
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Shift From Managing Self to Managing Others
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 05 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 05</div>
+
+        <h2 class="program-name">TRANSFORM</h2>
+
+        <div class="program-title">
+            Organisation Development
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Transforming Culture &amp; Organisational Systems
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 06 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 06</div>
+
+        <h2 class="program-name">GROW</h2>
+
+        <div class="program-title">
+            Executive &amp; Team Coaching
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Growing Individual &amp; Collective Capability
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+
+    <!-- PROGRAM 07 -->
+    <article class="program-card">
+
+        <div class="program-number">PROGRAM 07</div>
+
+        <h2 class="program-name">HILL</h2>
+
+        <div class="program-title">
+            Human Interaction in Leadership Lab
+        </div>
+
+        <div class="program-divider"></div>
+
+        <p class="program-description">
+            Preparing Leaders &amp; Organisations for the Future
+        </p>
+
+        <div class="program-content-placeholder">
+            Program details will be added here.
+        </div>
+
+    </article>
+
+</div>
+</div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    <div class="fmain">
+     <a aria-label="Advaya Humanistic Systems home" class="brand" href="advaya_title_case_selected.html#home">
+      <img alt="Advaya emblem" src="assets/12_advaya_emblem.png"/>
+       <span>
+        <strong>
+         advaya
+        </strong>
+        <small>
+         Together for Lasting Change
+        </small>
+       </span>
+     </a>
+     <nav class="fnav">
+      <a href="advaya_title_case_selected.html#approach">
+       Our Approach
+      </a>
+      <a href="advaya_title_case_selected.html#practice">
+       What We Do
+      </a>
+      <a href="advaya_title_case_selected.html#stories">
+       Client Stories
+      </a>
+      <a href="advaya_title_case_selected.html#about">
+       About Us
+      </a>
+      <a href="advaya_title_case_selected.html#conversation">
+       Let&rsquo;s Talk
+      </a>
+     </nav>
+    </div>
+    <div class="fbot">
+     <span>
+      &copy;
+      <span id="year">
+      </span>
+      Advaya Humanistic Systems
+     </span>
+     <span>
+      Bengaluru
+     </span>
+     <a href="#top">
+      Back to top &uarr;
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script>
+    const headerEl = document.getElementById('top');
+    const updateHeaderSolid = () => headerEl.classList.toggle('solid', scrollY > 40);
+    updateHeaderSolid();
+    addEventListener('scroll', updateHeaderSolid, { passive: true });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('.links a').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.querySelector('.links').classList.remove('open');
+      });
+    });
+
+    addEventListener('load', () => {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('smooth-scroll');
+      }
+    }, { once: true });
+  </script>
+ </body>
+</html>

@@ -1,0 +1,69 @@
+ADVAYA WEBSITE — QUICK EDIT GUIDE
+
+OPENING THE WEBSITE
+1. Extract the ZIP file completely.
+2. Keep index.html and the assets folder together.
+3. Double-click index.html to preview it in your browser.
+4. Open index.html in VS Code to edit it.
+
+CHANGE COLOURS, SIZES AND SPACING
+Open assets/site.css (shared by ALL pages) and search for: ADVAYA QUICK EDIT PANEL.
+Edit the values in that block only. Examples:
+- --edit-heading-colour: main heading colour
+- --edit-primary-colour: dark green buttons/footer
+- --edit-accent-colour: accent green
+- --edit-content-width: overall content width
+- --edit-body-font-size: paragraph size
+- --edit-main-heading-size: hero heading size
+- --edit-section-heading-size: section headings
+- --edit-card-heading-size: Dimensions of Change card headings
+- --edit-card-text-size: card paragraph size
+- --edit-approach-image-height: Our Approach image height
+- --edit-dimension-image-height: three Dimensions card image height
+- --edit-card-gap: space between the three cards
+- --edit-card-padding: inner spacing in cards
+
+CHANGE AN IMAGE
+All images are now separate files in the assets folder. Replace an image file
+with your own image and keep the same filename, or change the image path in
+the relevant <img src="assets/..."> line in index.html.
+
+CHANGE TEXT
+Use Ctrl+F in VS Code and search for the exact heading or sentence. Replace
+only the text between the HTML tags; do not remove the tags themselves.
+
+IMPORTANT
+Do not move index.html away from the assets folder. The website needs both.
+
+NAVIGATION TABS
+Open the ADVAYA QUICK EDIT PANEL in index.html and change:
+- --edit-nav-font-size: navigation text size (default 18px)
+- --edit-nav-gap: space between tabs (default 38px)
+- --edit-nav-font-weight: text thickness (default 500)
+These settings are applied after earlier header styles so they take effect.
+
+
+ADD THE THREE ADVAYA PEOPLE
+In index.html, search for: PEOPLE SECTION.
+Each team card has a portrait placeholder, a name, and a designation.
+To add a real portrait, replace the matching <div class="person-photo-placeholder" ...>...</div>
+with: <img class="person-photo-placeholder" src="assets/your-photo.jpg" alt="Person's name">
+Then add this CSS rule near the team styles if using real photos:
+.person-photo-placeholder { width:100%; object-fit:cover; display:block; }
+Keep the image file in the assets folder and update the filename in src.
+Replace “Name to be added” and “Designation to be added” with the correct details.
+The order is Advaya Story → People → Our Purpose & Principles.
+
+
+PAGES IN THIS WEBSITE
+- index.html ............ main page
+- kishore-gandhi.html, meenakshi.html, neela.html ... profile pages (open when a co-founder card is clicked)
+- program-portfolio.html, orsc.html ... detail pages (open from "More information" on the main page)
+Keep every .html file in the same folder as the assets folder.
+
+ADDING CONTENT TO A PAGE
+Open the page in VS Code and find the comment "ADD ... CONTENT BELOW".
+Replace the placeholder <p> with your text. Use <p> for paragraphs and <h2> for sub-headings.
+
+THE THREE TEXT STYLES (assets/site.css, search "UNIFORM TYPOGRAPHY")
+--ty-heading : headings (left)   --ty-sub : sub-headings (centred)   --ty-body : all other text

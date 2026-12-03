@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Neela, Co-founder and Director at Advaya Humanistic Systems." name="description"/>
+  <title>Neela — ADVAYA Humanistic Systems</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  
+  <link href="assets/site.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header id="top">
+   <div class="nav">
+    <a aria-label="Advaya Humanistic Systems home" class="brand" href="advaya_title_case_selected.html#home">
+     <img alt="Advaya emblem" src="assets/01_advaya_emblem.png"/>
+     <span>
+      <strong>
+       advaya
+      </strong>
+      <small>
+       Humanistic Systems
+      </small>
+     </span>
+    </a>
+    <button aria-label="Open navigation" class="menu" onclick="document.querySelector('.links').classList.toggle('open')">
+     ☰
+    </button>
+    <nav class="links">
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#approach">Our Approach</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#dimensions">Dimensions of Change</a>
+       <a href="advaya_title_case_selected.html#enable-change">How We Enable Change</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#practice">What We Do</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#program-portfolio">Program Portfolio</a>
+       <a href="advaya_title_case_selected.html#orsc">ORSC</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#stories">Client Stories</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#events">Events &amp; Experiences</a>
+       <a href="advaya_title_case_selected.html#transformation-in-practice">Transformation in Practice</a>
+       <a href="advaya_title_case_selected.html#industry-experience">Industry Experience</a>
+       <a href="advaya_title_case_selected.html#partners">Organizations we Partnered</a>
+      </div>
+     </div>
+      <div class="dd">
+      <a href="advaya_title_case_selected.html#about">About Us</a>
+      <div class="dd-menu">
+       <a href="advaya_title_case_selected.html#about">Advaya Story</a>
+       <a href="advaya_title_case_selected.html#people">People</a>
+       <a href="advaya_title_case_selected.html#purpose">Our Purpose &amp; Principles</a>
+       <a href="advaya_title_case_selected.html#values">Our Guiding Values</a>
+      </div>
+     </div>
+      <a class="cta" href="advaya_title_case_selected.html#conversation">
+       Let&rsquo;s Talk
+       <i>
+       </i>
+      </a>
+     </nav>
+   </div>
+  </header>
+  <main>
+   <section class="subpage">
+    <div class="wrap">
+     <a class="back-link" href="advaya_title_case_selected.html#people">&larr; Back to People</a>
+     <h1>Neela</h1>
+     <p class="page-role">Co-founder &amp; Director</p>
+     <div class="profile-layout">
+      <div class="profile-photo">
+       <img alt="Neela" src="assets/neela.jpg"/>
+      </div>
+      <div class="page-content">
+       <!-- ============ ADD NEELA'S PROFILE CONTENT BELOW ============
+            Use <p> for paragraphs and <h2> for sub-headings, e.g.
+            <h2>Background</h2>
+            <p>Your text here.</p>
+            ================================================================== -->
+       <p>Profile content will be added here.</p>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    <div class="fmain">
+     <a aria-label="Advaya Humanistic Systems home" class="brand" href="advaya_title_case_selected.html#home">
+      <img alt="Advaya emblem" src="assets/12_advaya_emblem.png"/>
+       <span>
+        <strong>
+         advaya
+        </strong>
+        <small>
+         Together for Lasting Change
+        </small>
+       </span>
+     </a>
+     <nav class="fnav">
+      <a href="advaya_title_case_selected.html#approach">
+       Our Approach
+      </a>
+      <a href="advaya_title_case_selected.html#practice">
+       What We Do
+      </a>
+      <a href="advaya_title_case_selected.html#stories">
+       Client Stories
+      </a>
+      <a href="advaya_title_case_selected.html#about">
+       About Us
+      </a>
+      <a href="advaya_title_case_selected.html#conversation">
+       Let&rsquo;s Talk
+      </a>
+     </nav>
+    </div>
+    <div class="fbot">
+     <span>
+      &copy;
+      <span id="year">
+      </span>
+      Advaya Humanistic Systems
+     </span>
+     <span>
+      Bengaluru
+     </span>
+     <a href="#top">
+      Back to top &uarr;
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script>
+    const headerEl = document.getElementById('top');
+    const updateHeaderSolid = () => headerEl.classList.toggle('solid', scrollY > 40);
+    updateHeaderSolid();
+    addEventListener('scroll', updateHeaderSolid, { passive: true });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('.links a').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.querySelector('.links').classList.remove('open');
+      });
+    });
+
+    addEventListener('load', () => {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('smooth-scroll');
+      }
+    }, { once: true });
+  </script>
+ </body>
+</html>
