@@ -3136,6 +3136,20 @@ header.solid {
 .brand small {
     font-size: 12px !important;
 }
+.brand .brand-tagline {
+    margin-top: 4px !important;
+    padding-left: 8px;
+    border-left: 1.5px solid var(--edit-accent-colour);
+    font-size: 11px !important;
+    font-style: italic;
+    letter-spacing: 0.04em !important;
+    text-transform: none !important;
+    color: var(--mut);
+}
+footer .brand .brand-tagline {
+    border-left-color: rgba(245, 242, 234, 0.55);
+    color: var(--ond);
+}
 .nav .links:not(#_) > a,
 .nav .links:not(#_) > .dd > a {
     font-size: 17px !important;
@@ -3196,14 +3210,14 @@ footer .fbot a:not(#_) {
 
 /* ---------- 2. Framed Editorial Hero ---------- */
 .hero {
-    padding-top: calc(96px + 68px) !important;
+    padding-top: calc(96px + 28px) !important;
     padding-bottom: 24px !important;
     background: linear-gradient(180deg, var(--h1) 0%, var(--h2) 48%, var(--paper) 100%) !important;
 }
 .stage {
     box-shadow: none !important;
     padding-top: 0 !important;
-    margin-top: 38px !important;
+    margin-top: 0 !important;
 }
 .stage svg.wave {
     display: none !important;
@@ -3697,6 +3711,36 @@ section h2:not(#_)::after,
     margin: 0 !important;
     text-align: left !important;
 }
+.talk .talk-link {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(var(--nr), 0.28);
+    padding-bottom: 2px;
+    transition: color .25s ease, border-color .25s ease;
+}
+.talk .talk-link:hover {
+    color: var(--edit-accent-colour);
+    border-bottom-color: var(--edit-accent-colour);
+}
+.talk .talk-contact {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.talk .talk-contact p {
+    margin: 0 !important;
+    text-align: left !important;
+}
+.talk .talk-contact a {
+    color: var(--edit-accent-colour);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.talk .talk-contact a:hover {
+    opacity: 0.8;
+}
 
 /* ---------- 8b. Sub-pages (profiles, ORSC, Program Portfolio) ---------- */
 .subpage .page-content h2:not(#_),
@@ -3734,7 +3778,7 @@ section h2:not(#_)::after,
 }
 @media (max-width: 700px) {
     .hero {
-        padding-top: 118px !important;
+        padding-top: 108px !important;
     }
     .vid.hero-banner {
         width: calc(100% - 28px) !important;
