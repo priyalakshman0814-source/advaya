@@ -5,127 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="description" content="Advaya Humanistic Systems — enabling people and organisations to thrive together."/>
   <title>Advaya — Humanistic Systems</title>
+  <link rel="icon" type="image/webp" href="assets/advaya-emblem.webp"/>
+  <link rel="preload" as="image" type="image/avif" href="assets/hero-1600.avif" imagesrcset="assets/hero-900.avif 900w, assets/hero-1600.avif 1600w" imagesizes="(max-width: 700px) calc(100vw - 28px), (max-width: 1316px) calc(100vw - 56px), 1260px" fetchpriority="high"/>
+  <link rel="stylesheet" href="assets/site.min.css?v=baa01b43"/>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">  
-  <link rel="stylesheet" href="assets/site.css"/>
-
-  <style id="advaya-uniform-typography-layout">
-    /* ADVAYA: clean official typography scale (preserves generous font sizes & Title Case) */
-    :root {
-      --advaya-text: #3f4548;
-      --advaya-heading: #2f4b3c;
-      --advaya-accent: #477f78;
-    }
-
-    /* Apply Baskerville across the entire page without altering case sensitivity */
-    * {
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-    }
-
-    /* Hero title: uppercase ONLY for "Enabling People / Evolving Systems" */
-    main .hero h1 {
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-      font-size: clamp(40px, 5vw, 66px) !important;
-      font-weight: 500 !important;
-      line-height: 1.18 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-      color: var(--advaya-heading) !important;
-      text-align: center !important;
-    }
-
-    /* Main section headings: Our Approach, Our Practice, Client Stories, etc. */
-    main h1[data-was="h2"] {
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-      font-size: clamp(32px, 3.2vw, 40px) !important;
-      font-weight: 600 !important;
-      line-height: 1.25 !important;
-      color: var(--advaya-heading) !important;
-    }
-
-    /* Subsection headings */
-    main h2[data-was="h3"],
-    main h5[data-was="h3"],
-    main h4[data-was="h3"] {
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-      font-size: clamp(26px, 2.6vw, 33px) !important;
-      font-weight: 500 !important;
-      line-height: 1.3 !important;
-      color: var(--advaya-heading) !important;
-      text-align: center !important;
-    }
-
-    /* Card item headings */
-    main .box h5[data-was="h3"],
-    main .dimension-card-body h5[data-was="h3"],
-    main .team-details h5[data-was="h3"],
-    main .step h5[data-was="h3"],
-    main .lines h3[data-was="h3"],
-    main .prow h2[data-was="h3"],
-    main .trio h2[data-was="h3"] {
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-      font-size: clamp(18px, 1.5vw, 20px) !important;
-      font-weight: 600 !important;
-      line-height: 1.35 !important;
-      color: var(--advaya-heading) !important;
-      text-align: center !important;
-    }
-
-    /* Supporting quote / minor headings */
-    main h5[data-was="h4"],
-    main h4:not([data-was="h3"]) {
-      font-size: clamp(18px, 1.7vw, 21px) !important;
-      font-weight: 400 !important;
-      line-height: 1.65 !important;
-    }
-
-    /* Generous readable body copy (not reduced) */
-    main p,
-    main li,
-    main .step span,
-    main .team-details small {
-      font-size: 16px !important;
-      font-weight: 400 !important;
-      line-height: 1.8 !important;
-      color: var(--advaya-text) !important;
-      font-family: "Baskerville", "Times New Roman", sans-serif !important;
-    }
-
-    /* High-contrast ivory heading on the dark forest Our Practice band */
-    main .practice h1[data-was="h2"] {
-      color: #F5F2EA !important;
-    }
-
-    @media (max-width: 768px) {
-      main .hero h1 { font-size: clamp(30px, 7vw, 46px) !important; }
-      main h1[data-was="h2"] { font-size: clamp(28px, 6vw, 34px) !important; }
-      main h2[data-was="h3"], main h5[data-was="h3"], main h4[data-was="h3"] {
-        font-size: clamp(23px, 5.2vw, 28px) !important;
-      }
-      main p, main li, main .step span, main .team-details small {
-        font-size: 16px !important;
-        line-height: 1.75 !important;
-      }
-    }
-
-    /* TITLE CASE EVERYWHERE: preserve source capitalization (hero h1 excluded) */
-    html body header, html body header *,
-    html body .nav, html body .nav *,
-    html body .links, html body .links *,
-    html body .dd-menu, html body .dd-menu a,
-    html body .cta, html body .brand, html body .brand *,
-    html body footer, html body footer *,
-    html body main section:not(.hero) h1, html body main h2, html body main h3,
-    html body main h4, html body main h5, html body main h6,
-    html body main .ghost, html body main .more-link,
-    html body main .subsection-heading, html body main .events-title,
-    html body main .partner-runway-title, html body main .purpose-heading {
-      text-transform: none !important;
-      letter-spacing: normal !important;
-    }
-  </style>
+  <style id="advaya-uniform-typography-layout">:root{--advaya-text:#3f4548;--advaya-heading:#2f4b3c;--advaya-accent:#477f78}*{font-family:Baskerville,"Times New Roman",sans-serif!important}main .hero h1{font-family:Baskerville,"Times New Roman",sans-serif!important;font-size:clamp(40px, 5vw, 66px)!important;font-weight:500!important;line-height:1.18!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--advaya-heading)!important;text-align:center!important}main h1[data-was=h2]{font-family:Baskerville,"Times New Roman",sans-serif!important;font-size:clamp(32px, 3.2vw, 40px)!important;font-weight:600!important;line-height:1.25!important;color:var(--advaya-heading)!important}main h2[data-was=h3],main h4[data-was=h3],main h5[data-was=h3]{font-family:Baskerville,"Times New Roman",sans-serif!important;font-size:clamp(26px, 2.6vw, 33px)!important;font-weight:500!important;line-height:1.3!important;color:var(--advaya-heading)!important;text-align:center!important}main .box h5[data-was=h3],main .dimension-card-body h5[data-was=h3],main .lines h3[data-was=h3],main .prow h2[data-was=h3],main .step h5[data-was=h3],main .team-details h5[data-was=h3],main .trio h2[data-was=h3]{font-family:Baskerville,"Times New Roman",sans-serif!important;font-size:clamp(18px, 1.5vw, 20px)!important;font-weight:600!important;line-height:1.35!important;color:var(--advaya-heading)!important;text-align:center!important}main h4:not([data-was=h3]),main h5[data-was=h4]{font-size:clamp(18px, 1.7vw, 21px)!important;font-weight:400!important;line-height:1.65!important}main .step span,main .team-details small,main li,main p{font-size:16px!important;font-weight:400!important;line-height:1.8!important;color:var(--advaya-text)!important;font-family:Baskerville,"Times New Roman",sans-serif!important}main .practice h1[data-was=h2]{color:#f5f2ea!important}@media (max-width:768px){main .hero h1{font-size:clamp(30px, 7vw, 46px)!important}main h1[data-was=h2]{font-size:clamp(28px, 6vw, 34px)!important}main h2[data-was=h3],main h4[data-was=h3],main h5[data-was=h3]{font-size:clamp(23px, 5.2vw, 28px)!important}main .step span,main .team-details small,main li,main p{font-size:16px!important;line-height:1.75!important}}html body .brand,html body .brand *,html body .cta,html body .dd-menu,html body .dd-menu a,html body .links,html body .links *,html body .nav,html body .nav *,html body footer,html body footer *,html body header,html body header *,html body main .events-title,html body main .ghost,html body main .more-link,html body main .partner-runway-title,html body main .purpose-heading,html body main .subsection-heading,html body main h2,html body main h3,html body main h4,html body main h5,html body main h6,html body main section:not(.hero) h1{text-transform:none!important;letter-spacing:normal!important}</style>
 </head>
 <body>
   <!--
@@ -139,7 +23,7 @@
   <header id="top">
     <div class="nav">
       <a class="brand" href="#home" aria-label="Advaya Humanistic Systems home">
-        <img src="assets/01_advaya_emblem.png" alt="Advaya emblem"/>
+        <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" decoding="sync"/></picture>
         <span>
           <strong>Advaya</strong>
           <small>Humanistic Systems</small>
@@ -147,7 +31,7 @@
         </span>
       </a>
 
-      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">
+      <button class="menu" type="button" aria-label="Open navigation">
         ☰
       </button>
 
@@ -202,7 +86,7 @@
       <div class="stage">
         <svg class="wave" aria-hidden="true" data-n="42" preserveaspectratio="none" viewbox="0 0 1440 340"></svg>
         <div class="vid hero-banner">
-          <img src="assets/02_people_looking_toward_a_shared_future_across_a_c.jpg" alt="People looking toward a shared future across a city skyline"/>
+          <picture><source type="image/avif" srcset="assets/hero-900.avif 900w, assets/hero-1600.avif 1600w" sizes="(max-width: 700px) calc(100vw - 28px), (max-width: 1316px) calc(100vw - 56px), 1260px"/><source type="image/webp" srcset="assets/hero-900.webp 900w, assets/hero-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 28px), (max-width: 1316px) calc(100vw - 56px), 1260px"/><img src="assets/hero-1600.webp" alt="People looking toward a shared future across a city skyline" width="1600" height="900" fetchpriority="high" decoding="sync"/></picture>
         </div>
       </div>
     </section>
@@ -216,7 +100,7 @@
             <h1 data-was="h2">Our Approach</h1>
             <!-- <h2 data-was="h3" class="subsection-heading" id="dimensions">Advaya Perspective</h2> -->
             <div class="approach-photo">
-              <img src="assets/03_people_sharing_perspectives_and_building_underst.jpg" alt="People sharing perspectives and building understanding together"/>
+              <picture><source type="image/avif" srcset="assets/03_people_sharing_perspectives_and_building_underst.avif"/><img src="assets/03_people_sharing_perspectives_and_building_underst.webp" alt="People sharing perspectives and building understanding together" width="1120" height="561" loading="lazy" decoding="async"/></picture>
             </div>
           </div>
 
@@ -240,7 +124,7 @@
         <div class="cards dimension-cards">
           <article>
             <div class="dimension-photo">
-              <img src="assets/04_a_facilitator_exploring_human_behaviour_and_pers.jpg" alt="A facilitator exploring human behaviour and perspectives in a small group discussion"/>
+              <picture><source type="image/avif" srcset="assets/04_a_facilitator_exploring_human_behaviour_and_pers.avif"/><img src="assets/04_a_facilitator_exploring_human_behaviour_and_pers.webp" alt="A facilitator exploring human behaviour and perspectives in a small group discussion" width="775" height="411" loading="lazy" decoding="async"/></picture>
             </div>
             <div class="dimension-card-body">
               <div class="t">
@@ -255,7 +139,7 @@
 
           <article>
             <div class="dimension-photo">
-              <img src="assets/05_colleagues_working_together_to_map_organizationa.jpg" alt="Colleagues working together to map organizational priorities and structures"/>
+              <picture><source type="image/avif" srcset="assets/05_colleagues_working_together_to_map_organizationa.avif"/><img src="assets/05_colleagues_working_together_to_map_organizationa.webp" alt="Colleagues working together to map organizational priorities and structures" width="795" height="414" loading="lazy" decoding="async"/></picture>
             </div>
             <div class="dimension-card-body">
               <div class="t">
@@ -270,7 +154,7 @@
 
           <article>
             <div class="dimension-photo">
-              <img src="assets/06_a_diverse_team_building_understanding_through_an.jpg" alt="A diverse team building understanding through an open coaching conversation"/>
+              <picture><source type="image/avif" srcset="assets/06_a_diverse_team_building_understanding_through_an.avif"/><img src="assets/06_a_diverse_team_building_understanding_through_an.webp" alt="A diverse team building understanding through an open coaching conversation" width="789" height="420" loading="lazy" decoding="async"/></picture>
             </div>
             <div class="dimension-card-body">
               <div class="t">
@@ -294,7 +178,7 @@
           </div>
 
           <div class="enable-visual">
-            <img src="assets/07_a_visual_journey_of_growth_and_transformation.jpg" alt="A visual journey of growth and transformation"/>
+            <picture><source type="image/avif" srcset="assets/07_a_visual_journey_of_growth_and_transformation.avif"/><img src="assets/07_a_visual_journey_of_growth_and_transformation.webp" alt="A visual journey of growth and transformation" width="1280" height="511" loading="lazy" decoding="async"/></picture>
           </div>
 
           <div>
@@ -306,10 +190,8 @@
             </div>
             <h2 class="subsection-heading" id="movements" data-was="h3">Our Approach Is Grounded in Five Interconnected Movements</h2>
           </div>
-
-          <!-- <div class="collaboration-visual"><img src="assets/08_a_diverse_group_sharing_ideas_and_collaborating_.jpg" alt="A diverse group sharing ideas and collaborating around a table"></div> -->
           <div class="collaboration-visual">
-            <img src="assets/09_a_diverse_group_sharing_ideas_and_collaborating_.jpg" alt="A diverse group sharing ideas and collaborating around a table"/>
+            <picture><source type="image/avif" srcset="assets/03_people_sharing_perspectives_and_building_underst.avif"/><img src="assets/03_people_sharing_perspectives_and_building_underst.webp" alt="A diverse group sharing ideas and collaborating around a table" width="1120" height="561" loading="lazy" decoding="async"/></picture>
           </div>
 
           <div class="steps">
@@ -366,12 +248,11 @@
           <div class="orsc-card">
             <h2 id="orsc" data-was="h3">Organization and Relationship Systems Coaching(ORSC)</h2>
             <a class="more-link" href="orsc.html">More information →</a>
-            <!-- <div class="orsc-card-image"><img src="assets/10_a_connected_network_of_people_representing_relat.jpg" alt="A connected network of people representing relationship systems coaching"></div> -->
           </div>
         </div>
 
         <div class="pimg orsc-visual">
-          <img src="assets/11_a_connected_network_of_people_representing_relat.jpg" alt="A connected network of people representing relationship systems coaching"/>
+          <picture><source type="image/avif" srcset="assets/11_a_connected_network_of_people_representing_relat.avif"/><img src="assets/11_a_connected_network_of_people_representing_relat.webp" alt="A connected network of people representing relationship systems coaching" width="1280" height="613" loading="lazy" decoding="async"/></picture>
         </div>
       </div>
     </section>
@@ -435,7 +316,7 @@
           <div class="team-grid">
             <article class="team-card">
               <div class="person-photo-placeholder">
-                <img src="assets/kishore.jpg" alt="Kishore Gandhi"/>
+                <picture><source type="image/avif" srcset="assets/kishore.avif"/><img src="assets/kishore.webp" alt="Kishore Gandhi" width="640" height="760" loading="lazy" decoding="async"/></picture>
               </div>
               <div class="team-details">
                 <h5 data-was="h3">
@@ -447,7 +328,7 @@
 
             <article class="team-card">
               <div class="person-photo-placeholder">
-                <img src="assets/meenakshi.jpg" alt="Meenakshi"/>
+                <picture><source type="image/avif" srcset="assets/meenakshi.avif"/><img src="assets/meenakshi.webp" alt="Meenakshi" width="760" height="760" loading="lazy" decoding="async"/></picture>
               </div>
               <div class="team-details">
                 <h5 data-was="h3">
@@ -459,7 +340,7 @@
 
             <article class="team-card consultant-card">
               <div class="person-photo-placeholder">
-                <img src="assets/manjula.jpg" alt="Manjula"/>
+                <picture><source type="image/avif" srcset="assets/manjula.avif"/><img src="assets/manjula.webp" alt="Manjula" width="745" height="760" loading="lazy" decoding="async"/></picture>
               </div>
               <div class="team-details">
                 <h5 data-was="h3">
@@ -471,7 +352,7 @@
 
             <article class="team-card consultant-card">
               <div class="person-photo-placeholder">
-                <img src="assets/Sincy.jpg" alt="Sincy"/>
+                <picture><source type="image/avif" srcset="assets/sincy.avif"/><img src="assets/sincy.webp" alt="Sincy" width="665" height="760" loading="lazy" decoding="async"/></picture>
               </div>
               <div class="team-details">
                 <h5 data-was="h3">
@@ -579,7 +460,7 @@
     <div class="wrap">
       <div class="fmain">
         <a class="brand" href="#home" aria-label="Advaya Humanistic Systems home">
-          <img src="assets/12_advaya_emblem.png" alt="Advaya emblem"/>
+          <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" loading="lazy" decoding="async"/></picture>
           <span>
             <strong>Advaya</strong>
             <small>Humanistic Systems</small>
@@ -603,350 +484,9 @@
     </div>
   </footer>
 
-  <!-- ── 1. Header Scroll, Mobile Menu, Hero Waves & Direct Hash Navigation ── -->
-  <script>
-    const headerEl = document.getElementById('top');
-    const updateHeaderSolid = () => headerEl.classList.toggle('solid', scrollY > 40);
-    updateHeaderSolid();
-    addEventListener('scroll', updateHeaderSolid, { passive: true });
+  <script defer src="assets/site.min.js?v=1df7695f"></script>
+  <script defer src="assets/home.min.js?v=00931c2b"></script>
 
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    document.querySelectorAll('.links a').forEach((link) => {
-      link.addEventListener('click', () => {
-        document.querySelector('.links').classList.remove('open');
-      });
-    });
-
-    function drawWaves() {
-      const cs = getComputedStyle(document.documentElement);
-      const c1 = cs.getPropertyValue('--w1').trim();
-      const c2 = cs.getPropertyValue('--w2').trim();
-      const svgNS = 'http://www.w3.org/2000/svg';
-
-      document.querySelectorAll('svg.wave').forEach((svg) => {
-        svg.innerHTML = '';
-        const count = +svg.dataset.n;
-        const height = +svg.viewBox.baseVal.height;
-
-        for (let i = 0; i < count; i++) {
-          let d = '';
-          for (let x = 0; x <= 1440; x += 30) {
-            const y = height * 0.5
-              + Math.sin(x / 190 + i * 0.09) * (46 + i * 1.6)
-              + Math.sin(x / 90 + i * 0.2) * 14
-              + (i - count / 2) * 3.4;
-            d += (x ? 'L' : 'M') + x + ',' + y.toFixed(1);
-          }
-
-          const path = document.createElementNS(svgNS, 'path');
-          path.setAttribute('d', d);
-          path.setAttribute('fill', 'none');
-          path.setAttribute('stroke', i % 5 ? c1 : c2);
-          path.setAttribute('stroke-opacity', (0.14 + 0.3 * Math.sin((i / count) * Math.PI)).toFixed(2));
-          path.setAttribute('stroke-width', '1');
-          svg.appendChild(path);
-        }
-      });
-    }
-    drawWaves();
-
-    /* Land directly on #hash sections when arriving from sub-pages; enable smooth scroll after load */
-    (function () {
-      const root = document.documentElement;
-      const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let userInteracted = false;
-
-      const markUserInteracted = () => {
-        userInteracted = true;
-      };
-      ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((ev) => {
-        addEventListener(ev, markUserInteracted, { passive: true, once: true });
-      });
-
-      function snapToHash() {
-        if (userInteracted || !location.hash) return;
-        let id = '';
-        try {
-          id = decodeURIComponent(location.hash.slice(1));
-        } catch (err) {
-          id = location.hash.slice(1);
-        }
-        const target = id ? document.getElementById(id) : null;
-        if (!target) return;
-
-        root.classList.remove('smooth-scroll');
-        target.scrollIntoView({ behavior: 'auto', block: 'start' });
-        updateHeaderSolid();
-      }
-
-      snapToHash();
-      addEventListener('DOMContentLoaded', snapToHash, { once: true });
-      addEventListener('load', () => {
-        snapToHash();
-        requestAnimationFrame(() => {
-          setTimeout(() => {
-            if (!prefersReducedMotion()) {
-              root.classList.add('smooth-scroll');
-            }
-          }, 50);
-        });
-      }, { once: true });
-
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener('click', () => {
-          if (!prefersReducedMotion()) {
-            root.classList.add('smooth-scroll');
-          }
-        });
-      });
-    })();
-  </script>
-
-  <!-- ── 2. Events & Experiences Continuous Gallery Runway ── -->
-  <script>
-    (function () {
-      const slideHost = document.getElementById('eventSlides');
-      const carousel = document.querySelector('.events-carousel');
-      if (!slideHost || !carousel) return;
-
-      const bundledEvents = [
-        'IMG-20261125-WA0022.jpg', 'IMG-20261125-WA0023.jpg', 'IMG-20261125-WA0024.jpg',
-        'IMG-20261125-WA0025.jpg', 'IMG-20261125-WA0026.jpg', 'IMG-20261125-WA0027.jpg',
-        'IMG-20261125-WA0028.jpg', 'IMG-20261125-WA0030.jpg', 'IMG-20261125-WA0031.jpg',
-        'IMG-20261125-WA0032.jpg', 'IMG-20261125-WA0033.jpg', 'IMG-20261125-WA0034.jpg',
-        'IMG-20261125-WA0035.jpg', 'IMG-20261125-WA0036.jpg', 'IMG-20261125-WA0037.jpg',
-        'IMG-20261125-WA0038.jpg', 'IMG-20261125-WA0039.jpg', 'IMG-20261125-WA0040.jpg',
-        'IMG-20261125-WA0041.jpg', 'IMG-20261125-WA0042.jpg', 'IMG-20261125-WA0044.jpg',
-        'IMG-20261125-WA0045.jpg', 'IMG-20261125-WA0046.jpg', 'IMG-20261125-WA0047.jpg',
-        'IMG-20261125-WA0048.jpg', 'IMG-20261125-WA0049.jpg', 'IMG-20261125-WA0050.jpg',
-        'IMG-20261125-WA0051.jpg', 'IMG-20261125-WA0052.jpg', 'IMG-20261125-WA0053.jpg',
-        'IMG-20261125-WA0054.jpg', 'IMG-20261125-WA0055.jpg'
-      ];
-      const files = bundledEvents.map((file) => 'assets/events/' + file);
-      const count = files.length;
-      if (!count) return;
-
-      slideHost.innerHTML = '';
-      const cardsByIndex = [];
-      let needsMeasure = true;
-      let halfWidth = 0;
-
-      function makeCard(src, index, copy) {
-        const card = document.createElement('div');
-        card.className = 'event-card';
-        card.dataset.variant = String(index % 6);
-
-        const frame = document.createElement('div');
-        frame.className = 'event-frame';
-
-        const img = document.createElement('img');
-        img.className = 'event-slide';
-        img.src = src;
-        img.alt = 'Advaya event and experience image ' + (index + 1);
-        img.loading = 'eager';
-        img.decoding = 'async';
-        img.style.animationDelay = '-' + ((index * 1.4) % 9).toFixed(1) + 's';
-
-        const syncOrientation = () => {
-          if (img.naturalHeight > img.naturalWidth) {
-            cardsByIndex[index].forEach((c) => c.classList.add('is-portrait'));
-            needsMeasure = true;
-          }
-        };
-
-        img.addEventListener('load', syncOrientation);
-        frame.appendChild(img);
-        card.appendChild(frame);
-        slideHost.appendChild(card);
-
-        cardsByIndex[index] = cardsByIndex[index] || [];
-        cardsByIndex[index][copy] = card;
-        if (img.complete && img.naturalWidth) syncOrientation();
-      }
-
-      /* Render two copies side-by-side for a seamless infinite marquee loop */
-      for (let copy = 0; copy < 2; copy++) {
-        files.forEach((src, index) => makeCard(src, index, copy));
-      }
-
-      const allCards = [...slideHost.children];
-      function measure() {
-        if (allCards.length >= count * 2) {
-          halfWidth = allCards[count].offsetLeft - allCards[0].offsetLeft;
-        }
-        needsMeasure = false;
-      }
-      measure();
-
-      window.addEventListener('resize', () => { needsMeasure = true; });
-      window.addEventListener('load', () => { needsMeasure = true; });
-
-      const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const SPEED_PX_PER_SEC = 68;
-      let offset = 0;
-      let nudgePending = 0;
-      let lastTime = performance.now();
-
-      function tick(now) {
-        const dt = Math.min((now - lastTime) / 1000, 0.05);
-        lastTime = now;
-
-        if (needsMeasure) measure();
-
-        if (halfWidth > 0) {
-          if (!prefersReducedMotion()) {
-            offset += SPEED_PX_PER_SEC * dt;
-          }
-          if (Math.abs(nudgePending) > 0.2) {
-            const delta = nudgePending * Math.min(1, dt * 8);
-            offset += delta;
-            nudgePending -= delta;
-          } else {
-            nudgePending = 0;
-          }
-          offset = ((offset % halfWidth) + halfWidth) % halfWidth;
-          slideHost.style.transform = 'translate3d(' + (-offset.toFixed(2)) + 'px,0,0)';
-        }
-        requestAnimationFrame(tick);
-      }
-      requestAnimationFrame(tick);
-
-      const prevBtn = document.querySelector('.event-arrow.prev');
-      const nextBtn = document.querySelector('.event-arrow.next');
-      if (prevBtn) prevBtn.onclick = () => { nudgePending -= 340; };
-      if (nextBtn) nextBtn.onclick = () => { nudgePending += 340; };
-
-      let touchStartX = null;
-      carousel.addEventListener('touchstart', (e) => {
-        touchStartX = e.touches[0].clientX;
-      }, { passive: true });
-      carousel.addEventListener('touchmove', (e) => {
-        if (touchStartX === null || halfWidth <= 0) return;
-        const currentX = e.touches[0].clientX;
-        offset = (((offset + (touchStartX - currentX)) % halfWidth) + halfWidth) % halfWidth;
-        touchStartX = currentX;
-      }, { passive: true });
-      carousel.addEventListener('touchend', () => {
-        touchStartX = null;
-      }, { passive: true });
-    })();
-  </script>
-
-  <!-- ── 3. Organizations We Partnered Logo Runway ── -->
-  <script>
-    (function () {
-      const track = document.getElementById('partnerTrack');
-      if (!track) return;
-
-      const logos = [
-        { file: 'GAMMON.png', url: 'http://www.gammonindia.com/' },
-        { file: 'gangabathfittings_logo.jpg', url: 'https://www.gangahospital.com/' },
-        { file: 'smithsgroupplc_logo.jpg', url: 'https://share.google/xXdVoB5R9fbhbYaDy' },
-        { file: 'CLOUDENIENE.jpg', url: 'https://www.cloudninecare.com/' },
-        { file: 'BHEL.png', url: 'https://share.google/AejpTPd06GvaJ3M5o' },
-        { file: 'VOVLO.png', url: 'https://share.google/CjkmEtrLaXiLb8km3' },
-        { file: 'cherieblair.png', url: 'https://cherieblairfoundation.org/' },
-        { file: 'L&TConstruction.jpg', url: 'https://share.google/eNRFQxPqnioeoweCx' },
-        { file: 'TITSN.jpg', url: 'https://www.titanteal.com/' },
-        { file: 'SUZLON.png', url: 'https://share.google/8MyoIs2QuB0bBpIQN' },
-        { file: 'TEAL.jpg', url: 'https://www.titancompany.in/titan-engineering-%26-automation-ltd' },
-        { file: 'KODIAK.jpg', url: 'https://www.kodiaknetworks.com' },
-        { file: 'ADANI.jpg', url: 'https://www.adanipower.com/' },
-        { file: 'SCHENIDER.png', url: 'https://www.se.com/ww/en/' },
-        { file: 'GOJEK.png', url: 'https://www.gojek.com/en-id' },
-        { file: 'ansesource.png', url: 'https://ansrsource.com/' },
-        { file: 'payu.png', url: 'https://payu.in/' },
-        { file: 'microsoft.png', url: 'https://www.microsoft.com/en-in' },
-        { file: 'akamai.png', url: 'https://www.akamai.com/' },
-        { file: 'isb&m.png', url: 'https://isbm.ac.in/nande/' },
-        { file: 'PESU-new-logo.png', url: 'https://share.google/265CKVoXqwXa9tOdK' },
-        { file: 'CiniCell-01.jpg', url: 'https://cinicell.org/' },
-        { file: 'logo_solar.png', url: 'https://www.solargroup.com/' }
-      ];
-
-      track.innerHTML = '';
-      const makeLogo = (item) => {
-        const label = item.file.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
-        const chip = document.createElement('a');
-        chip.className = 'partner-chip';
-        chip.href = item.url;
-        chip.target = '_blank';
-        chip.rel = 'noopener noreferrer';
-        chip.setAttribute('aria-label', 'Visit ' + label);
-
-        const img = document.createElement('img');
-        img.src = 'assets/logos/' + item.file;
-        img.alt = label;
-        img.loading = 'eager';
-        img.onerror = () => chip.remove();
-
-        chip.appendChild(img);
-        track.appendChild(chip);
-      };
-
-      /* Duplicate sequence for continuous CSS marquee animation */
-      logos.forEach(makeLogo);
-      logos.forEach(makeLogo);
-    })();
-  </script>
-
-  <!-- ── 4. Subtle Card Scroll-Reveal ── -->
-  <script>
-    (function () {
-      try {
-        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-        const selector = '.box,.team-card,.dimension-cards article,.orsc-card,.step,.pimg,.collaboration-visual';
-        const elements = Array.prototype.slice.call(document.querySelectorAll(selector));
-        document.documentElement.classList.add('lux-on');
-
-        const hasHash = !!location.hash;
-        const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('lux-in');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.04, rootMargin: '0px 0px -2% 0px' });
-
-        elements.forEach((el, index) => {
-          el.classList.add('lux-reveal');
-          if (hasHash && el.getBoundingClientRect().top < viewportHeight) {
-            el.classList.add('lux-in');
-          } else {
-            el.style.transitionDelay = ((index % 3) * 55) + 'ms';
-            observer.observe(el);
-          }
-        });
-
-        setTimeout(() => {
-          elements.forEach((el) => el.classList.add('lux-in'));
-        }, 2500);
-      } catch (err) {
-        document.documentElement.classList.remove('lux-on');
-      }
-    })();
-  </script>
-
-  <style id="advaya-title-case-final">
-    /* Final Title Case override (excludes Hero H1, which uses uppercase Baskerville) */
-    html:not(#a):not(#b) body:not(#c) section:not(.hero) h1:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) h2:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) h3:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) h4:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) h5:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) h6:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) header :not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) footer :not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) .ghost:not(#d):not(#e),
-    html:not(#a):not(#b) body:not(#c) [data-was]:not(#d):not(#e) {
-      text-transform: none !important;
-      font-variant-caps: normal !important;
-      letter-spacing: normal !important;
-    }
-  </style>
+  <style id="advaya-title-case-final">html:not(#a):not(#b) body:not(#c) .ghost:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) [data-was]:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) footer :not(#d):not(#e),html:not(#a):not(#b) body:not(#c) h2:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) h3:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) h4:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) h5:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) h6:not(#d):not(#e),html:not(#a):not(#b) body:not(#c) header :not(#d):not(#e),html:not(#a):not(#b) body:not(#c) section:not(.hero) h1:not(#d):not(#e){text-transform:none!important;font-variant-caps:normal!important;letter-spacing:normal!important}</style>
 </body>
 </html>

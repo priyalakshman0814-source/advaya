@@ -5,17 +5,15 @@
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="Program Portfolio at Advaya Humanistic Systems." name="description"/>
   <title>Program Portfolio — ADVAYA Humanistic Systems</title>
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/webp" href="assets/advaya-emblem.webp"/>
   
-  <link href="assets/site.css" rel="stylesheet"/>
+  <link href="assets/site.min.css?v=baa01b43" rel="stylesheet"/>
  </head>
  <body>
   <header id="top">
    <div class="nav">
     <a aria-label="Advaya Humanistic Systems home" class="brand" href="index.html#home">
-     <img alt="Advaya emblem" src="assets/01_advaya_emblem.png"/>
+     <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" decoding="sync"/></picture>
      <span>
       <strong> 
        Advaya
@@ -28,7 +26,7 @@
       </small>
      </span>
     </a>
-    <button aria-label="Open navigation" class="menu" onclick="document.querySelector('.links').classList.toggle('open')">
+    <button type="button" aria-label="Open navigation" class="menu" >
      ☰
     </button>
     <nav class="links">
@@ -79,114 +77,7 @@
      <h1>Program Portfolio</h1>
      <div class="page-content">
 
-<style>
-/* ==========================================
-   ADVAYA – PROGRAM PORTFOLIO
-   Uniform, elegant, compact card design
-   ========================================== */
-
-.program-portfolio {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 32px;
-}
-
-/* All cards share the same appearance */
-.program-card {
-    background: #fdfdfb;
-    border: 1px solid rgba(47, 75, 60, 0.14);
-    border-radius: 16px;
-    padding: 30px 32px;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-    min-height: auto;
-    overflow: hidden;
-}
-
-.program-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 28px rgba(47, 75, 60, 0.06);
-}
-
-/* Program number */
-.program-number {
-    font-size: 12px;
-    letter-spacing: 1.8px;
-    font-weight: 500;
-    color: #8a998e;
-    margin-bottom: 18px;
-}
-
-/* Program name */
-.program-name {
-    font-size: 30px;
-    line-height: 1.25;
-    font-weight: 600;
-    color: #2f4b3c;
-    margin: 0 0 12px;
-}
-
-/* Program title */
-.program-title {
-    font-size: 17px;
-    line-height: 1.6;
-    font-weight: 500;
-    color: #46594d;
-    margin: 0 0 16px;
-}
-
-/* Small decorative divider */
-.program-divider {
-    width: 40px;
-    height: 1px;
-    background: #9aaa9e;
-    margin: 18px 0;
-}
-
-/* Program tagline */
-.program-description {
-    font-size: 15px;
-    line-height: 1.75;
-    color: #68766d;
-    margin: 0;
-}
-
-/* Future content area */
-.program-content-placeholder {
-    margin-top: 20px;
-    padding-top: 16px;
-    border-top: 1px solid rgba(47, 75, 60, 0.12);
-    font-size: 13px;
-    color: #929c95;
-    line-height: 1.6;
-}
-
-/* Remove any special featured-card styling */
-.program-card.featured {
-    background: #fdfdfb;
-    color: inherit;
-}
-
-/* Responsive design */
-@media (max-width: 768px) {
-    .program-portfolio {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .program-card {
-        padding: 24px;
-    }
-
-    .program-name {
-        font-size: 26px;
-    }
-
-    .program-title {
-        font-size: 16px;
-    }
-}
-</style>
+<style>.program-portfolio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}.program-card{background:#fdfdfb;border:1px solid rgba(47,75,60,.14);border-radius:16px;padding:30px 32px;transition:transform .25s,box-shadow .25s;min-height:auto;overflow:hidden}.program-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(47,75,60,.06)}.program-number{font-size:12px;letter-spacing:1.8px;font-weight:500;color:#8a998e;margin-bottom:18px}.program-name{font-size:30px;line-height:1.25;font-weight:600;color:#2f4b3c;margin:0 0 12px}.program-title{font-size:17px;line-height:1.6;font-weight:500;color:#46594d;margin:0 0 16px}.program-divider{width:40px;height:1px;background:#9aaa9e;margin:18px 0}.program-description{font-size:15px;line-height:1.75;color:#68766d;margin:0}.program-content-placeholder{margin-top:20px;padding-top:16px;border-top:1px solid rgba(47,75,60,.12);font-size:13px;color:#929c95;line-height:1.6}.program-card.featured{background:#fdfdfb;color:inherit}@media (max-width:768px){.program-portfolio{grid-template-columns:1fr;gap:16px}.program-card{padding:24px}.program-name{font-size:26px}.program-title{font-size:16px}}</style>
 
 
 <div class="program-portfolio">
@@ -367,7 +258,7 @@
    <div class="wrap">
     <div class="fmain">
      <a aria-label="Advaya Humanistic Systems home" class="brand" href="index.html#home">
-      <img alt="Advaya emblem" src="assets/12_advaya_emblem.png"/>
+      <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" loading="lazy" decoding="async"/></picture>
        <span>
         <strong>
          Advaya
@@ -414,25 +305,6 @@
     </div>
    </div>
   </footer>
-  <script>
-    const headerEl = document.getElementById('top');
-    const updateHeaderSolid = () => headerEl.classList.toggle('solid', scrollY > 40);
-    updateHeaderSolid();
-    addEventListener('scroll', updateHeaderSolid, { passive: true });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    document.querySelectorAll('.links a').forEach((link) => {
-      link.addEventListener('click', () => {
-        document.querySelector('.links').classList.remove('open');
-      });
-    });
-
-    addEventListener('load', () => {
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.documentElement.classList.add('smooth-scroll');
-      }
-    }, { once: true });
-  </script>
+  <script defer src="assets/site.min.js?v=1df7695f"></script>
  </body>
 </html>

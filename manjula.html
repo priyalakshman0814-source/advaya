@@ -5,19 +5,17 @@
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="Manjula Loganathan, Organization Development Consultant and Leadership Coach at Advaya Humanistic Systems." name="description"/>
   <title>Manjula Loganathan — ADVAYA Humanistic Systems</title>
+  <link rel="icon" type="image/webp" href="assets/advaya-emblem.webp"/>
 
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-
-  <link href="assets/site.css" rel="stylesheet"/>
+  <link rel="preload" as="image" type="image/avif" href="assets/manjula.avif" fetchpriority="high"/>
+  <link href="assets/site.min.css?v=baa01b43" rel="stylesheet"/>
 </head>
 
 <body>
 <header id="top">
   <div class="nav">
     <a aria-label="Advaya Humanistic Systems home" class="brand" href="index.html#home">
-      <img alt="Advaya emblem" src="assets/01_advaya_emblem.png"/>
+      <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" decoding="sync"/></picture>
       <span>
         <strong>Advaya</strong>
         <small>Humanistic Systems</small>
@@ -25,7 +23,7 @@
       </span>
     </a>
 
-    <button aria-label="Open navigation" class="menu" onclick="document.querySelector('.links').classList.toggle('open')">
+    <button type="button" aria-label="Open navigation" class="menu" >
       ☰
     </button>
 
@@ -86,7 +84,7 @@
       <div class="profile-layout">
 
         <div class="profile-photo">
-          <img alt="Manjula Loganathan" src="assets/manjula.jpg"/>
+          <picture><source type="image/avif" srcset="assets/manjula.avif"/><img src="assets/manjula.webp" alt="Manjula Loganathan" width="745" height="760" fetchpriority="high" decoding="sync"/></picture>
         </div>
 
         <div class="page-content">
@@ -222,7 +220,7 @@
   <div class="wrap">
     <div class="fmain">
       <a aria-label="Advaya Humanistic Systems home" class="brand" href="index.html#home">
-        <img alt="Advaya emblem" src="assets/12_advaya_emblem.png"/>
+        <picture><source type="image/avif" srcset="assets/advaya-emblem.avif"/><img src="assets/advaya-emblem.webp" alt="Advaya emblem" width="68" height="68" loading="lazy" decoding="async"/></picture>
         <span>
           <strong>Advaya</strong>
           <small>Humanistic Systems</small>
@@ -251,26 +249,7 @@
   </div>
 </footer>
 
-<script>
-  const h = document.getElementById('top'),
-        f = () => h.classList.toggle('solid', scrollY > 40);
-
-  f();
-  addEventListener('scroll', f, { passive: true });
-
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  document.querySelectorAll('.links a').forEach(a =>
-    a.addEventListener('click', () =>
-      document.querySelector('.links').classList.remove('open')
-    )
-  );
-  addEventListener('load', () => {
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('smooth-scroll');
-    }
-  }, { once: true });
-</script>
+<script defer src="assets/site.min.js?v=1df7695f"></script>
 
 </body>
 </html>
